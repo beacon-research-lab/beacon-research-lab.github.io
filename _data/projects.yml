@@ -35,14 +35,14 @@
   ongoing: 1
   summary: "[One- or two-sentence summary of the lab's work on this award.] [SAMHSA's Project AWARE](https://www.samhsa.gov/mental-health/children-and-families/school-health/project-aware) supports school-based youth mental health awareness and connection to services."
 
-- title: "[Catalyst Award project title]"
-  period: "2026–2027"
+- title: "Belonging & Community Connection: A Continuum of Care for Rural Prevention and Wellness"
+  period: "2026–2028"
   kicker: "CMS · Rural Health Transformation"
   funder: "Catalyst Award, federal Rural Health Transformation Program (RHTP), funded by the Centers for Medicare & Medicaid Services and administered by the Oregon Health Authority"
-  lead: "Implementation and evaluation partner"
+  lead: "South Lane School District, with Beacon Research Lab as research and evaluation partner"
   members:
   ongoing: 1
-  summary: "[One- or two-sentence summary of the project.] ([About Oregon's RHTP Catalyst Awards](https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx))"
+  summary: "Led by the South Lane Early Learning Center in Cottage Grove, Oregon, this project is building a connected system of prevention and wellness supports for children, families and school staff in a rural community. Our lab supports the needs assessment, data collection and evaluation. ([Project website](https://beacon-research-lab.github.io/slsd-site/)) ([About Oregon's RHTP Catalyst Awards](https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx))"
 
 # Past Projects
 - title: "Rapid Engagement"
