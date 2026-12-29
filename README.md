@@ -32,6 +32,11 @@ Placeholders are written in `[square brackets]`. Search the repo for `[` to find
 - `tag = {theme-one}` lists it under that research theme's "Selected papers".
 - `pdf`, `arxiv`, `doi`, `url`, `code`, `abstract` fields become buttons.
 
+## Search engines
+
+Each build writes `sitemap.xml` (every public page) and a `robots.txt` that points to it, using `jekyll-sitemap`. New pages are added automatically.
+To leave a page out of the sitemap, add `sitemap: false` to its front matter.
+
 ## Running locally
 
 ```bash
