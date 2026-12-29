@@ -45,6 +45,7 @@ sass:
 
 plugins:
   - jekyll-scholar
+  - jekyll-sitemap
 
 markdown: kramdown
 highlighter: rouge
