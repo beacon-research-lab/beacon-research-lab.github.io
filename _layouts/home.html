@@ -91,6 +91,17 @@ layout: default
   </div>
 </section>
 
+<section class="band band-tint" aria-labelledby="papers-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="overline">Publications</p>
+      <h2 id="papers-title">Recent papers</h2>
+      <a class="section-link" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
+    </div>
+    <div class="publications">{% bibliography --max 3 %}</div>
+  </div>
+</section>
+
 <section class="cta-band">
   <div class="container">
     <div class="row">

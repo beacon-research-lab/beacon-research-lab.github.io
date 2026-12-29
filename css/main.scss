@@ -145,6 +145,41 @@ a { text-underline-offset: 3px; }
 .member-links a:hover { color: $plum; text-decoration: none; }
 @media (max-width: 767px) { .member-card.featured { flex-direction: column; } }
 
+ul.team-grid { list-style: none; padding: 0; }
+.team-grid > li { max-width: none; }
+.member-initials { display: inline-flex; align-items: center; justify-content: center; background: $rose; color: $ink; font-size: 30px; font-weight: 600; font-stretch: 112%; letter-spacing: -.02em; }
+.member-affiliation { font-size: 14.5px; line-height: 1.45; color: $ink; margin-bottom: 8px; }
+ul.member-links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.member-links a { display: inline-flex; align-items: center; min-height: 28px; margin: 0; }
+
+.pi-profile { display: grid; grid-template-columns: 220px minmax(0, 1fr) 290px; gap: 28px 44px; padding: 16px 0 24px; align-items: start; }
+.pi-portrait .member-photo { width: 220px; height: 260px; border-radius: 2px; }
+.pi-portrait .member-initials { font-size: 76px; }
+.pi-profile h3 { margin: 0 0 6px; padding: 0; border: 0; font-size: 36px; letter-spacing: -.03em; line-height: 1.15; }
+.pi-affiliation { font-weight: 600; margin-bottom: 18px; }
+.pi-bio { font-size: 18px; line-height: 1.65; }
+.topic-list { list-style: none; padding: 0; margin: 20px 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.topic-list li { background: $blush; border: 1px solid $line; padding: 4px 12px; font-size: 14px; font-weight: 500; }
+.pi-work { border-top: 2px solid $ink; padding-top: 16px; }
+.pi-work h4 { margin: 0 0 4px; font-size: 17px; }
+.pi-work ul { list-style: none; padding: 0; margin: 0 0 20px; }
+.pi-work li { padding: 14px 0; border-bottom: 1px solid $line; font-size: 15.5px; line-height: 1.4; }
+.pi-work li a { color: $ink; font-weight: 600; }
+.pi-work li span { display: block; margin-top: 4px; font-size: 13.5px; color: $muted; }
+.join-panel { display: flex; align-items: center; justify-content: space-between; gap: 32px; background: $blush; border: 1px solid $line; padding: 40px; margin-top: 64px; }
+.page-body .join-panel h2 { margin: 0 0 8px; padding: 0; border: 0; font-size: 28px; }
+.join-panel p:last-child { margin: 0; }
+.join-panel .btn { flex-shrink: 0; margin: 0; }
+@media (max-width: 1199px) { .pi-profile { grid-template-columns: 180px minmax(0, 1fr); } .pi-portrait .member-photo { width: 180px; height: 212px; } .pi-work { grid-column: 1 / -1; } }
+@media (max-width: 767px) {
+  .pi-profile { grid-template-columns: 1fr; }
+  .pi-portrait .member-photo { width: 132px; height: 156px; }
+  .pi-portrait .member-initials { font-size: 48px; }
+  .pi-profile h3 { font-size: 30px; }
+  .team-grid { grid-template-columns: 1fr; }
+  .join-panel { flex-direction: column; align-items: flex-start; padding: 28px 22px; }
+}
+
 /* ---------- Projects ---------- */
 .project-list { margin-bottom: 40px; }
 .project-card { display: grid; grid-template-columns: 170px 1fr; gap: 32px; padding: 32px 0; border-bottom: 1px solid $line; }
@@ -199,7 +234,7 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, [tabindex]:focus-visi
 #footer a:focus-visible, .utility-bar a:focus-visible { outline-color: $rose; box-shadow: none; }
 /* Links inside running text are underlined so they don't rely on color alone (WCAG 1.4.1). */
 main p a:not(.btn):not(.text-link), main li a, main dd a, .project-summary a, #footer p a { text-decoration: underline; text-decoration-thickness: 1px; }
-main .focus-list a, main .news-more, main .member-links a, main .work-card, main .section-link { text-decoration: none; }
+main .focus-list a, main .news-more, main .member-links li a, main .work-card, main .section-link { text-decoration: none; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
 
 /* ---------- Photo-led layout (places only, no people) ---------- */
@@ -239,6 +274,7 @@ img.cover { display: block; width: 100%; height: 100%; object-fit: cover; backgr
 .feature-logo img { position: static; display: block; width: 100%; max-width: 411px; height: auto; }
 .feature-logo figcaption { color: $muted; font-size: 13px; text-align: center; }
 .feature-body { padding: 48px 44px; }
+.feature-body .status-pill { display: inline-block; }
 .feature-body h2 { margin: 16px 0 20px; font-size: 30px; }
 .feature-body .project-facts { margin-bottom: 28px; }
 

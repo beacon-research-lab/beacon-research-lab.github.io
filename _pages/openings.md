@@ -5,19 +5,18 @@ permalink: /openings/
 lead: "Join the Beacon Research Lab."
 ---
 
+{% comment %} To advertise a position, add a line under this heading:
+- **Position title**: short description. Deadline: date. [Official ad](https://...)
+{% endcomment %}
+
 ## Open positions
 
-- **[Position title, e.g. PhD student in ...]**: [short description]. Deadline: [date]. [Link to the official ad](#)
-- **[Position title, e.g. Postdoctoral researcher in ...]**: [short description]. Deadline: [date]. [Link to the official ad](#)
+No positions are posted right now. We still welcome inquiries, including from applicants with their own fellowship or funding.
 
-*If no positions are listed, we may still welcome applicants with their own fellowship or funding. Please get in touch.*
+## Get in touch
 
-## Prospective PhD students and postdocs
+Email [{{ site.email }}](mailto:{{ site.email }}) with:
 
-[Explain how prospective students apply, e.g. through the department's graduate program, and what to include when emailing the PI: a short statement of interest, a CV and transcripts.]
-
-Email: [{{ site.email }}](mailto:{{ site.email }})
-
-## Undergraduate and Master's students
-
-[Describe thesis projects, research assistant roles or summer programs available to students at {{ site.lab.institution }}.]
+- a short note on your interests and how they connect to [our research](/about/#research)
+- your CV or résumé
+- the kind of role you are looking for: undergraduate, graduate or postdoctoral

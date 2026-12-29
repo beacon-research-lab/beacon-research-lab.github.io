@@ -1,0 +1,10 @@
+{%- assign m = include.member -%}
+{%- assign who = m.name | split: "," | first -%}
+{%- if m.email or m.website or m.scholar or m.orcid -%}
+<ul class="member-links" role="list">
+{% if m.email %}<li><a href="mailto:{{ m.email }}">{% include icon.html name="mail" %}Email<span class="sr-only"> {{ who }}</span></a></li>{% endif %}
+{% if m.website %}<li><a href="{{ m.website }}">{% include icon.html name="globe" %}Profile<span class="sr-only"> of {{ who }}</span></a></li>{% endif %}
+{% if m.scholar %}<li><a href="{{ m.scholar }}">{% include icon.html name="mortar-board" %}Scholar<span class="sr-only"> page of {{ who }}</span></a></li>{% endif %}
+{% if m.orcid %}<li><a href="https://orcid.org/{{ m.orcid }}">{% include icon.html name="link-external" %}ORCID<span class="sr-only"> record of {{ who }}</span></a></li>{% endif %}
+</ul>
+{%- endif -%}

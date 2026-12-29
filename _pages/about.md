@@ -30,10 +30,13 @@ We pair large state administrative and epidemiological datasets with close partn
 {{ theme.description | markdownify }}
 {% if theme.members %}<p class="meta">Team: {{ theme.members }}</p>{% endif %}
 {% assign theme_query = "@*[tag=" | append: theme.key | append: "]*" %}
+{% capture theme_papers %}{% bibliography --query {{ theme_query }} %}{% endcapture %}
+{% if theme_papers contains "<li>" %}
 <a class="pub-btn" data-toggle="collapse" href="#{{ theme.key }}-papers" role="button" aria-expanded="false" aria-controls="{{ theme.key }}-papers">Selected papers<span class="sr-only"> on {{ theme.title | downcase }}</span></a>
 <div class="collapse" id="{{ theme.key }}-papers">
-<div class="publications">{% bibliography --query {{ theme_query }} %}</div>
+<div class="publications">{{ theme_papers }}</div>
 </div>
+{% endif %}
 </div>
 </section>
 {% endfor %}

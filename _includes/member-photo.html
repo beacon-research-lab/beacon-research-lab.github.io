@@ -1,0 +1,7 @@
+{%- comment -%} Photo if there is one, otherwise the person's initials (decorative: the name follows in text). {%- endcomment -%}
+{%- if include.member.photo -%}
+<img src="{{ '/images/team/' | append: include.member.photo | relative_url }}" alt="Portrait of {{ include.member.name | split: ',' | first }}" class="member-photo" width="320" height="320" loading="lazy" decoding="async">
+{%- else -%}
+{%- assign words = include.member.name | split: "," | first | split: " " -%}
+<span class="member-photo member-initials" aria-hidden="true">{{ words.first | slice: 0 }}{{ words.last | slice: 0 }}</span>
+{%- endif -%}

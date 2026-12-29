@@ -1,0 +1,77 @@
+---
+title: Our People
+layout: page
+permalink: /people/
+lead: "Researchers in prevention science, psychology, education and data engineering, working on one question: what keeps young people safe?"
+---
+
+{% assign pi = site.data.team_members | where: "featured", true | first %}
+{% assign groups = "Leadership,Research Team,Collaborators" | split: "," %}
+{% if pi %}
+<h2 id="{{ pi.group | slugify }}">{{ pi.group }}</h2>
+<section class="pi-profile" aria-labelledby="pi-name">
+<div class="pi-portrait">{% include member-photo.html member=pi %}</div>
+<div class="pi-main">
+<p class="overline">{{ pi.role }}</p>
+<h3 id="pi-name">{{ pi.name }}</h3>
+{% if pi.affiliation %}<p class="pi-affiliation">{{ pi.affiliation }}</p>{% endif %}
+{% if pi.bio %}<p class="pi-bio">{{ pi.bio }}</p>{% endif %}
+{% if pi.topics %}<ul class="topic-list" role="list" aria-label="Research interests">{% for t in pi.topics %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+{% include member-links.html member=pi %}
+</div>
+<div class="pi-work">
+<h4>Current studies</h4>
+<ul>
+{% assign active = site.data.projects | where: "ongoing", 1 %}
+{% for p in active %}{% if p.lead contains "Mark Hammond" %}<li><a href="{{ '/projects/' | relative_url }}#project-{{ forloop.index }}">{{ p.title }}</a><span>{{ p.kicker }}</span></li>{% endif %}{% endfor %}
+</ul>
+<a class="text-link" href="{{ '/publications/' | relative_url }}">See publications <span aria-hidden="true">&rarr;</span></a>
+</div>
+</section>
+{% endif %}
+
+{% for group in groups %}
+{% assign people = site.data.team_members | where: "group", group | where_exp: "m", "m.featured != true" %}
+{% if people.size > 0 %}
+<section class="people-group" aria-labelledby="{{ group | slugify }}">
+{% unless pi and group == pi.group %}<h2 id="{{ group | slugify }}">{{ group }}</h2>{% endunless %}
+<ul class="team-grid" role="list">
+{% for member in people %}
+<li class="member-card">
+{% include member-photo.html member=member %}
+<div>
+<h3>{{ member.name }}</h3>
+<p class="member-role">{{ member.role }}</p>
+{% if member.affiliation %}<p class="member-affiliation">{{ member.affiliation }}</p>{% endif %}
+{% if member.bio %}<p class="member-bio">{{ member.bio }}</p>{% endif %}
+{% include member-links.html member=member %}
+</div>
+</li>
+{% endfor %}
+</ul>
+</section>
+{% endif %}
+{% endfor %}
+
+{% if site.data.alumni.size > 0 %}
+<section class="people-group" aria-labelledby="alumni">
+<h2 id="alumni">Alumni</h2>
+<table class="table alumni-table">
+<thead><tr><th scope="col">Name</th><th scope="col">Role in the lab</th><th scope="col">Years</th><th scope="col">Now</th></tr></thead>
+<tbody>
+{% for a in site.data.alumni %}
+<tr><td>{{ a.name }}</td><td>{{ a.role }}</td><td>{{ a.years }}</td><td>{{ a.now }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+</section>
+{% endif %}
+
+<section class="join-panel" aria-labelledby="join-title">
+<div>
+<p class="overline">Join us</p>
+<h2 id="join-title">Do work that reaches schools and communities.</h2>
+<p>We are open to new lab members, from undergraduates to postdoctoral researchers.</p>
+</div>
+<a class="btn btn-beacon" href="{{ '/openings/' | relative_url }}">How to join</a>
+</section>

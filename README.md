@@ -21,11 +21,13 @@ through GitHub Actions (`.github/workflows/pages.yml`) in about a minute.
 | Publications | `_bibliography/publications.bib` (BibTeX) |
 | Featured publications | `_data/publist.yml` |
 | Projects and funders | `_data/projects.yml`, `_pages/projects.md` |
-| Page text | `_pages/*.md` |
+| Page text | `_pages/` |
 | Logos, favicon and app icons | `images/brand/` (lockup for light backgrounds, reverse lockup for dark, app icon, black mark) |
 | Colors and fonts (Mona Sans) | `_sass/_variables.scss`, `css/main.scss`, `_includes/head.html` |
 
-Placeholders are written in `[square brackets]`. Search the repo for `[` to find them.
+Placeholders are written in `[square brackets]`. In `_data/` and in the address in `_config.yml`, they stay off the live site until you replace them, and the build log lists each one (`_plugins/hidePlaceholders.rb`). Markdown links such as `[text](https://…)` are not affected.
+
+People without a photo show their initials. To add a photo, put a square image in `images/team/` and set `photo:` in `_data/team_members.yml`.
 
 ### Publications tips
 - `published = {0}` puts an entry under **Under review**.
