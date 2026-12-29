@@ -21,6 +21,7 @@ through GitHub Actions (`.github/workflows/pages.yml`) in about a minute.
 | Publications | `_bibliography/publications.bib` (BibTeX) |
 | Featured publications | `_data/publist.yml` |
 | Projects and funders | `_data/projects.yml`, `_pages/projects.md` |
+| Crisis lines (footer and Get help page) | `_data/crisis_support.yml` |
 | Page text | `_pages/` |
 | Logos, favicon and app icons | `images/brand/` (lockup for light backgrounds, reverse lockup for dark, app icon, black mark) |
 | Colors and fonts (Mona Sans) | `_sass/_variables.scss`, `css/main.scss`, `_includes/head.html` |

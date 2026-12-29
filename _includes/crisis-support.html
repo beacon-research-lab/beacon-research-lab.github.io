@@ -1,0 +1,9 @@
+<ul class="crisis-list" role="list">
+{% for line in site.data.crisis_support %}
+<li>
+<p class="crisis-name">{{ line.name }}</p>
+<p class="crisis-detail">{{ line.detail }}</p>
+<p class="crisis-actions">{% for a in line.actions %}<a href="{{ a.url }}">{{ a.label }}</a>{% endfor %}</p>
+</li>
+{% endfor %}
+</ul>

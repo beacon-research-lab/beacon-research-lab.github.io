@@ -55,6 +55,7 @@
   affiliation: "Department of Psychology, University of Oregon"
   photo:
   bio: "Studies how daily stress, family relationships and interventions shape adolescent depression and suicide risk."
+  topics: ["Emotion regulation", "Family relationships"]
   email:
   website: "https://cas.uoregon.edu/directory/profiles/all/sunnybai"
 
@@ -64,14 +65,17 @@
   affiliation: "College of Education, University of Oregon"
   photo:
   bio: "Studies school-based screening, prevention and treatment for emotional and behavioral disorders, including suicide prevention."
+  topics: ["School behavioral health", "Substance misuse prevention"]
   email:
   website: "https://education.uoregon.edu/directory/faculty/all/jseeley"
 
 - name: "Kurt Michael, PhD"
   group: Collaborators
   role: "Professor"
+  affiliation: "University of Oregon and The Jed Foundation"
   photo:
-  bio: "Studies school mental health, adolescent suicide prevention and rural health care."
+  bio: "Clinical psychologist who studies school mental health, adolescent suicide prevention and rural health care."
+  topics: ["Postvention", "Lethal means safety", "Rural mental health"]
   email:
   website:
 

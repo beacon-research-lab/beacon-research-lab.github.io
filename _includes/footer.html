@@ -1,5 +1,12 @@
 <footer id="footer">
   <div class="container">
+    {% unless page.hide_crisis_footer %}
+    <section class="crisis-panel" aria-labelledby="crisis-title">
+      <h2 id="crisis-title">If you need support right now</h2>
+      {% include crisis-support.html %}
+      <p class="crisis-more">In immediate danger, call <a href="tel:911">911</a>. <a href="{{ '/get-help/' | relative_url }}">More ways to get help</a></p>
+    </section>
+    {% endunless %}
     <div class="row">
       <div class="col-sm-5">
         <p class="footer-brand">

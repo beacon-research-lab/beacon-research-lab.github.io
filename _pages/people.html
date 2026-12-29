@@ -44,6 +44,7 @@ lead: "Researchers in prevention science, psychology, education and data enginee
 <p class="member-role">{{ member.role }}</p>
 {% if member.affiliation %}<p class="member-affiliation">{{ member.affiliation }}</p>{% endif %}
 {% if member.bio %}<p class="member-bio">{{ member.bio }}</p>{% endif %}
+{% if member.topics %}<ul class="topic-list" role="list" aria-label="Research interests">{% for t in member.topics %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
 {% include member-links.html member=member %}
 </div>
 </li>

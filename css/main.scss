@@ -222,6 +222,24 @@ ul.member-links { list-style: none; padding: 0; margin: 0; display: flex; flex-w
 .footer-brand { margin: 0 0 20px; }
 .brand-lockup-reverse { display: block; height: 64px; width: auto; border-radius: 6px; }
 
+/* ---------- Crisis support ---------- */
+.utility-crisis a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; margin-left: 6px; }
+.utility-crisis a + a { margin-left: 18px; }
+.crisis-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px 32px; }
+.crisis-list li { max-width: none; border-top: 2px solid $plum; padding: 14px 0 0; }
+.crisis-name { font-weight: 600; font-size: 17px; margin: 0 0 4px; }
+.crisis-detail { font-size: 14.5px; line-height: 1.5; margin: 0 0 8px; }
+.crisis-actions { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; }
+.crisis-actions a { font-weight: 600; font-size: 15px; display: inline-flex; align-items: center; min-height: 32px; }
+.crisis-emergency { background: $rose; padding: 18px 22px; max-width: none; font-size: 18px; }
+#footer .crisis-panel { border: 1px solid rgba(255,255,255,.28); padding: 28px 30px 22px; margin-bottom: 56px; }
+#footer .crisis-panel h2 { color: #fff; font-size: 24px; margin: 0 0 20px; }
+#footer .crisis-list li { border-top-color: $rose; padding: 14px 0 0; }
+#footer .crisis-name { color: #fff; }
+.crisis-more { margin: 22px 0 0; }
+.member-card .topic-list { gap: 6px; margin: 10px 0 12px; }
+.member-card .topic-list li { font-size: 13px; padding: 2px 9px; }
+
 /* ---------- Octicons ---------- */
 .octicon { display: inline-block; width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px; }
 .member-links a, address a { white-space: nowrap; }
