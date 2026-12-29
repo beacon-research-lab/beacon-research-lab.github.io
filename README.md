@@ -34,8 +34,10 @@ Placeholders are written in `[square brackets]`. Search the repo for `[` to find
 
 ## Search engines
 
-Each build writes `sitemap.xml` (every public page) and a `robots.txt` that points to it, using `jekyll-sitemap`. New pages are added automatically.
+Each build writes `sitemap.xml` (every finished public page) and a `robots.txt` that points to it, using `jekyll-sitemap`. New pages are added automatically.
 To leave a page out of the sitemap, add `sitemap: false` to its front matter.
+
+Pages that still show `[square bracket]` placeholders are kept out of search results and the sitemap, and return on the next build after you fill them in (`_plugins/hidePlaceholdersFromSearch.rb`). The home page always stays in search; only its placeholder text is kept out of result previews. The build log lists the hidden pages.
 
 ## Running locally
 
