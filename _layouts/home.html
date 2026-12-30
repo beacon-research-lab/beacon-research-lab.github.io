@@ -37,10 +37,10 @@ layout: default
         <p class="overline">What we do</p>
         <h2 id="focus-title">Research built for the decisions schools and communities face.</h2>
       </div>
-      <p>We partner with schools, health systems and state agencies to study what keeps young people safe, and turn findings into tools people can use.</p>
+      <p>We partner with schools, health systems and state agencies to study what prevents suicide and supports behavioral health, and turn findings into tools people can use.</p>
     </div>
     <div class="focus-cards">
-    {% assign icons = "telescope,beaker,location" | split: "," %}
+    {% assign icons = "telescope,beaker,people" | split: "," %}
     {% for theme in site.data.research_themes limit: 3 %}
       <article class="focus-card">
         {% assign icon_name = icons[forloop.index0] %}{% include icon.html name=icon_name %}
