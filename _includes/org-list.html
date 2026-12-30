@@ -1,6 +1,5 @@
-{% assign orgs = site.data.partners | where: "type", include.type %}
 <ul class="org-grid" role="list">
-{% for org in orgs %}
+{% for org in site.data.partners %}
   <li class="org-card">
     {% if org.logo %}<img src="{{ '/images/partners/' | append: org.logo | relative_url }}" alt="" class="org-logo">{% endif %}
     <h3 class="org-name">{% if org.url %}<a href="{{ org.url }}" rel="noopener">{{ org.name }}</a>{% else %}{{ org.name }}{% endif %}</h3>

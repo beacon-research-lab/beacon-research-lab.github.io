@@ -2,6 +2,7 @@
 title: Openings
 layout: page
 permalink: /openings/
+published: false # hidden from the site; see "Hidden pages" in README.md
 lead: "Join the Beacon Research Lab."
 ---
 

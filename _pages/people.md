@@ -6,10 +6,6 @@ lead: "The people behind the Beacon Research Lab."
 banner_photo: school_building
 ---
 
-<div class="callout">
-  We are open to new lab members. <a href="{{ '/openings/' | relative_url }}">Apply to join &rarr;</a>
-</div>
-
 {% assign groups = "Leadership,Research Team,Collaborators" | split: "," %}
 {% for group in groups %}
 {% assign people = site.data.team_members | where: "group", group %}

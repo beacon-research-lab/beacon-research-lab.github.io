@@ -17,15 +17,19 @@ through GitHub Actions (`.github/workflows/pages.yml`) in about a minute.
 | News (newest first) | `_data/news.yml` |
 | People and alumni | `_data/team_members.yml`, `_data/alumni.yml`; photos in `images/team/` |
 | Research themes (About page) | `_data/research_themes.yml`; images in `images/research/` |
-| Partners, funders and contracting partners (About page) | `_data/partners.yml` |
+| Partners, funders and contracting partners (Projects page) | `_data/partners.yml` |
 | Publications | `_bibliography/publications.bib` (BibTeX) |
 | Featured publications | `_data/publist.yml` |
-| Projects and funders | `_data/projects.yml`, `_pages/projects.md` |
+| Projects | `_data/projects.yml`, `_pages/projects.md` |
 | Page text | `_pages/*.md` |
 | Logos, favicon and app icons | `images/brand/` (lockup for light backgrounds, reverse lockup for dark, app icon, black mark) |
 | Colors and fonts (Mona Sans) | `_sass/_variables.scss`, `css/main.scss`, `_includes/head.html` |
 
 Placeholders are written in `[square brackets]`. Search the repo for `[` to find them.
+
+### Hidden pages
+The Openings and Publications pages are hidden: `published: false` in `_pages/openings.md` and `_pages/publications.md` keeps them off the site.
+To bring one back, delete that line and add its link to `_includes/header.html` and `_includes/footer.html`.
 
 ### Publications tips
 - `published = {0}` puts an entry under **Under review**.
