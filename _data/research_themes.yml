@@ -1,25 +1,25 @@
 # key is used to link papers: add  tag = {key}  to a BibTeX entry to list it under that theme.
 # DRAFT copy based on the lab's current grants. Edit freely.
-- key: youth-suicide-prevention
+- key: suicide-prevention
   number: "01"
-  title: "Youth suicide prevention"
-  summary: "Measuring what works to prevent youth suicide, and for whom, using statewide data."
-  description: "We study how prevention systems reach young people at risk, linking state administrative and epidemiological data to outcomes such as suicidal ideation, attempts and emergency care. Our goal is evidence that state agencies and schools can act on."
+  title: "Suicide prevention"
+  summary: "Measuring what works to prevent suicide, and for whom, using statewide data."
+  description: "We study how prevention systems reach people at risk in schools, health care and communities, linking state administrative and epidemiological data to outcomes such as suicidal ideation, attempts and emergency care. Our goal is evidence that state agencies, health systems, schools and communities can act on."
   members: "Mark Hammond"
   image:
 
-- key: school-mental-health
+- key: mental-health-systems
   number: "02"
-  title: "School mental health systems"
-  summary: "Building the organizational and workforce capacity schools need to support student wellbeing."
-  description: "We examine how staffing, training and organizational readiness shape the delivery of evidence-based mental health supports in schools, and evaluate statewide initiatives that strengthen them."
+  title: "Mental health systems"
+  summary: "Building the organizational and workforce capacity that schools, health care and communities need to support mental health."
+  description: "We examine how staffing, training and organizational readiness shape the delivery of evidence-based mental health supports in schools, health care and community settings, and evaluate statewide initiatives that strengthen them."
   members: "Mark Hammond"
   image:
 
-- key: rural-mental-health
+- key: behavioral-health-promotion
   number: "03"
-  title: "Rural health transformation"
-  summary: "Evaluating investments that expand access to care in rural communities."
-  description: "We partner on efforts to transform rural health systems, providing rigorous evaluation so that new investments translate into better access and outcomes for rural Oregonians."
+  title: "Behavioral health promotion"
+  summary: "Evaluating programs that promote wellbeing, prevent problems early and connect people to care."
+  description: "We partner with communities, including rural communities, on efforts that promote mental health and wellbeing, strengthen connection and make it easier to get support early. Our evaluations show partners what is working and where to improve."
   members: "Mark Hammond"
   image:

@@ -2,7 +2,7 @@
 title: About
 layout: page
 permalink: /about/
-lead: "Applied research on the systems that keep young people safe and well."
+lead: "Applied research to prevent suicide and strengthen the systems that keep people safe and well."
 banner_photo: oregon_treeline
 ---
 
