@@ -6,15 +6,11 @@ lead: "Funded projects and the organizations that support our work."
 banner_photo: oregon_coast
 ---
 
-## Funders
-
-Our work is supported by:
-
-- [National Institute of Mental Health (NIMH)](https://www.nimh.nih.gov)
-- [Centers for Disease Control and Prevention, National Center for Injury Prevention and Control](https://www.cdc.gov/injury/)
-- [Substance Abuse and Mental Health Services Administration (SAMHSA)](https://www.samhsa.gov)
-- [Centers for Medicare & Medicaid Services](https://www.cms.gov), through the [Oregon Health Authority's Rural Health Transformation Program](https://www.oregon.gov/oha/HPA/HP/Pages/rural-health-transformation.aspx)
-- [ACCESS Center, Prevention Science Institute, University of Oregon](https://psiaccesscenter.uoregon.edu/pilot-projects/)
+<section class="org-section" aria-labelledby="funders">
+<h2 id="funders">Funders and contracting partners</h2>
+<p class="section-intro">Our work is supported by grants and contracts from federal and state agencies and the University of Oregon, and carried out with schools and community organizations.</p>
+{% include org-list.html %}
+</section>
 
 {% assign ongoing = site.data.projects | where: "ongoing", 1 %}
 {% assign past = site.data.projects | where: "ongoing", 0 %}

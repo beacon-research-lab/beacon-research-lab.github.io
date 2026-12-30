@@ -2,7 +2,7 @@
 <nav class="utility-bar hidden-xs" aria-label="Utility">
   <div class="container">
     <span>{{ site.lab.department }} &middot; {{ site.lab.institution }}</span>
-    <span class="utility-links"><a href="{{ '/openings/' | relative_url }}">Careers</a><a href="{{ '/contact/' | relative_url }}">Contact</a></span>
+    <span class="utility-links"><a href="{{ '/contact/' | relative_url }}">Contact</a></span>
   </div>
 </nav>
 <nav class="navbar navbar-default navbar-static-top beacon-nav" aria-label="Main">
@@ -20,7 +20,7 @@
     </div>
     <div class="collapse navbar-collapse" id="navbar-collapse-1">
       <ul class="nav navbar-nav navbar-right">
-        {% assign nav = "Home|/,About|/about/,Our People|/people/,Publications|/publications/,Projects|/projects/,News|/news/,Openings|/openings/" | split: "," %}
+        {% assign nav = "Home|/,About|/about/,Our People|/people/,Projects|/projects/,News|/news/" | split: "," %}
         {% for item in nav %}
           {% assign parts = item | split: "|" %}
           <li{% if page.url == parts[1] %} class="active"{% endif %}><a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a></li>

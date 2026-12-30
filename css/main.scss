@@ -104,12 +104,8 @@ a { text-underline-offset: 3px; }
 .theme-img { width: 260px; max-width: 40%; object-fit: cover; }
 @media (max-width: 767px) { .theme-card { flex-direction: column; } .theme-img { max-width: 100%; } }
 
-/* ---------- About: on-page nav, partners and funders ---------- */
-.on-this-page { padding: 0 0 28px; margin-bottom: 8px; }
-.on-this-page ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 28px; }
-.on-this-page a { font-weight: 600; color: $ink; border-bottom: 2px solid $rose; padding-bottom: 2px; }
-.on-this-page a:hover, .on-this-page a:focus { border-bottom-color: $plum; text-decoration: none; color: $ink; }
-.org-section { margin-top: 56px; scroll-margin-top: 24px; }
+/* ---------- Projects: funders and contracting partners ---------- */
+.org-section { margin: 24px 0 56px; }
 .org-section h2 { scroll-margin-top: 24px; }
 .section-intro { color: $muted; max-width: 42em; margin-bottom: 8px; }
 .org-grid { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 32px; }
