@@ -204,18 +204,20 @@ img.cover { display: block; width: 100%; height: 100%; object-fit: cover; backgr
 .btn-outline { border-radius: 2px; padding: 11.5px 26px; font-weight: 600; color: $ink; background: transparent; border: 1.5px solid $ink; margin: 0 18px 10px 0; }
 .btn-outline:hover, .btn-outline:focus { background: $ink; color: #fff; }
 
-.hero.hero-photo { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); padding: 0; min-height: 560px; }
+.hero.hero-photo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 0; min-height: 400px; }
 .hero.hero-photo::after { display: none; }
-.hero-text { display: flex; align-items: center; padding: 80px 56px 72px max(15px, calc((100vw - 1170px) / 2 + 15px)); }
+.hero-text { display: flex; align-items: center; padding: 44px 48px 40px max(15px, calc((100vw - 1170px) / 2 + 15px)); }
 .hero-inner { max-width: 560px; }
-.hero-photo .display { font-size: 52px; }
-.hero-media { position: relative; min-height: 360px; background: $rose; }
+.hero-photo .display { font-size: 40px; line-height: 1.1; margin-bottom: 16px; }
+.hero-photo .hero-tagline { font-size: 18px; margin-bottom: 24px; }
+.hero-photo .hero-actions { margin-bottom: 0; }
+.hero-media { position: relative; min-height: 0; background: $rose; }
 .hero-media img { position: absolute; inset: 0; }
 @media (max-width: 991px) {
   .hero.hero-photo { grid-template-columns: 1fr; min-height: 0; }
-  .hero-media { order: -1; min-height: 0; aspect-ratio: 16 / 9; }
-  .hero-text { padding: 48px 15px 40px; }
-  .hero-photo .display { font-size: 38px; }
+  .hero-media { order: -1; aspect-ratio: 5 / 2; }
+  .hero-text { padding: 32px 15px; }
+  .hero-photo .display { font-size: 32px; }
 }
 
 .intro-head { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end; margin-bottom: 44px; }
@@ -259,4 +261,4 @@ img.cover { display: block; width: 100%; height: 100%; object-fit: cover; backgr
 }
 .who::before, .who::after { display: none; }
 .band-tint > .container > .overline { margin-bottom: 20px; }
-.hero-media img.hero-image { object-position: 50% 40%; }
+.hero-media img.hero-image { object-position: 50% 25%; }
