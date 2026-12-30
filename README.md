@@ -16,11 +16,11 @@ through GitHub Actions (`.github/workflows/pages.yml`) in about a minute.
 | Lab name, tagline, email, address, department | `_config.yml` |
 | News (newest first) | `_data/news.yml` |
 | People and alumni | `_data/team_members.yml`, `_data/alumni.yml`; photos in `images/team/` |
-| Research themes (About page) | `_data/research_themes.yml`; images in `images/research/` |
-| Partners, funders and contracting partners (Projects page) | `_data/partners.yml` |
+| Research focus areas (Research page) | `_data/research_themes.yml`; images in `images/research/` |
+| Partners, funders and contracting partners (Research page) | `_data/partners.yml` |
 | Publications | `_bibliography/publications.bib` (BibTeX) |
 | Featured publications | `_data/publist.yml` |
-| Projects | `_data/projects.yml`, `_pages/projects.md` |
+| Projects (Research page) | `_data/projects.yml`; `theme` sets the focus area each project appears under |
 | Page text | `_pages/*.md` |
 | Logos, favicon and app icons | `images/brand/` (lockup for light backgrounds, reverse lockup for dark, app icon, black mark) |
 | Colors and fonts (Mona Sans) | `_sass/_variables.scss`, `css/main.scss`, `_includes/head.html` |
@@ -28,8 +28,9 @@ through GitHub Actions (`.github/workflows/pages.yml`) in about a minute.
 Placeholders are written in `[square brackets]`. Search the repo for `[` to find them.
 
 ### Hidden pages
-The Openings and Publications pages are hidden: `published: false` in `_pages/openings.md` and `_pages/publications.md` keeps them off the site.
+The News, Openings and Publications pages are hidden: `published: false` in `_pages/news.md`, `_pages/openings.md` and `_pages/publications.md` keeps them off the site.
 To bring one back, delete that line and add its link to `_includes/header.html` and `_includes/footer.html`.
+The "Latest from the lab" section on the home page comes back by itself when News does. Replace the placeholder items in `_data/news.yml` first.
 
 ### Publications tips
 - `published = {0}` puts an entry under **Under review**.
@@ -65,5 +66,5 @@ MIT, like the template it's based on. Bootstrap 3 is © Twitter, Inc. (MIT).
 
 ## Accessibility
 
-The site targets **WCAG 2.2 AA**: text contrast of at least 4.5:1, links in running text are underlined, every interactive element has a visible keyboard focus ring, a "Skip to main content" link, labelled landmarks (`Utility`, `Main` navigation), `aria-current` on the active page, a logical heading order, and reduced motion for visitors who ask for it.
+The site targets **WCAG 2.2 AA**: text contrast of at least 4.5:1, links in running text are underlined, every interactive element has a visible keyboard focus ring, a "Skip to main content" link, labelled landmarks (`Main` and `On this page` navigation), `aria-current` on the active page, a logical heading order, and reduced motion for visitors who ask for it.
 When you add content, give every image meaningful `alt` text (or `alt=""` if it's decorative), and avoid putting the light orange shades behind small orange text.

@@ -8,7 +8,7 @@ layout: default
       <h1 class="display" id="hero-title">{{ site.headline }}</h1>
       <p class="hero-tagline">{{ site.tagline }}</p>
       <p class="hero-actions">
-        <a class="btn btn-beacon" href="{{ '/projects/' | relative_url }}">Explore our work</a>
+        <a class="btn btn-beacon" href="{{ '/research/' | relative_url }}">Explore our research</a>
         <a class="btn btn-outline" href="{{ '/contact/' | relative_url }}">Partner with us</a>
       </p>
     </div>
@@ -46,7 +46,7 @@ layout: default
         {% assign icon_name = icons[forloop.index0] %}{% include icon.html name=icon_name %}
         <h3>{{ theme.title }}</h3>
         <p>{{ theme.summary }}</p>
-        <a class="text-link" href="{{ '/about/' | relative_url }}#{{ theme.key }}">Learn more<span class="sr-only"> about {{ theme.title | downcase }}</span> <span aria-hidden="true">&rarr;</span></a>
+        <a class="text-link" href="{{ '/research/' | relative_url }}#{{ theme.key }}">Learn more<span class="sr-only"> about {{ theme.title | downcase }}</span> <span aria-hidden="true">&rarr;</span></a>
       </article>
     {% endfor %}
     </div>
@@ -74,7 +74,7 @@ layout: default
           <dt>Leads</dt><dd>{{ featured.lead }}</dd>
           <dt>Period</dt><dd>{{ featured.period }}</dd>
         </dl>
-        <a class="btn btn-beacon" href="{{ '/projects/' | relative_url }}#project-1">Read about the project</a>
+        <a class="btn btn-beacon" href="{{ '/research/' | relative_url }}#{{ featured.key }}">Read about the project</a>
       </div>
     </article>
   </div>
@@ -105,6 +105,8 @@ layout: default
   </div>
 </section>
 
+{% assign news_page = site.pages | where: "url", "/news/" | first %}
+{% if news_page %}
 <section class="band" aria-labelledby="news-title">
   <div class="container">
     <div class="section-head">
@@ -122,3 +124,4 @@ layout: default
     </ul>
   </div>
 </section>
+{% endif %}

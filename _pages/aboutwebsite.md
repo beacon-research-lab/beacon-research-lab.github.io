@@ -15,11 +15,11 @@ All content is plain text, so you can edit it directly on GitHub (open a file, c
 | Lab name, tagline, email, address | `_config.yml` |
 | News items (newest first) | `_data/news.yml` |
 | People and alumni | `_data/team_members.yml`, `_data/alumni.yml` (photos go in `images/team/`) |
-| Research themes | `_data/research_themes.yml` |
+| Research focus areas | `_data/research_themes.yml` |
 | Partners, funders and contracting partners | `_data/partners.yml` |
 | Publication list | `_bibliography/publications.bib` (BibTeX) |
 | Highlighted publications | `_data/publist.yml` |
-| Projects and funding | `_data/projects.yml` and `_pages/projects.md` |
+| Projects and funding | `_data/projects.yml` (`theme` sets the focus area) |
 | Page text | the files in `_pages/` |
 | Colors and fonts | `css/main.scss` |
 

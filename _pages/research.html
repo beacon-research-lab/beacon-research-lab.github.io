@@ -1,0 +1,65 @@
+---
+title: Research
+layout: page
+permalink: /research/
+lead: "Applied research to prevent suicide and strengthen the systems that keep people safe and well."
+excerpt: "Focus areas, active and completed projects, and funders of the Beacon Research Lab: suicide prevention, mental health systems and behavioral health promotion."
+banner_photo: oregon_coast
+---
+
+<p class="page-intro">We pair large state administrative and epidemiological datasets with close partnerships in schools, health systems and state agencies. The result is research designed from the start to inform decisions.</p>
+
+<nav class="jump-nav" aria-label="On this page">
+<ul>
+{% for theme in site.data.research_themes %}<li><a href="#{{ theme.key }}">{{ theme.title }}</a></li>
+{% endfor %}<li><a href="#funders">Funders and contracting partners</a></li>
+</ul>
+</nav>
+
+{% for theme in site.data.research_themes %}
+{% assign area_projects = site.data.projects | where: "theme", theme.key %}
+{% assign ongoing = area_projects | where: "ongoing", 1 %}
+{% assign past = area_projects | where: "ongoing", 0 %}
+{% assign ordered = ongoing | concat: past %}
+<section class="research-area" id="{{ theme.key }}" aria-labelledby="{{ theme.key }}-title">
+<h2 id="{{ theme.key }}-title">{{ theme.title }}</h2>
+{% if theme.image %}<img src="{{ '/images/research/' | append: theme.image | relative_url }}" alt="" class="theme-img">{% endif %}
+{{ theme.description | markdownify }}
+{% if theme.members %}<p class="meta">Team: {{ theme.members }}</p>{% endif %}
+{% if ordered.size > 0 %}
+<p class="area-projects">Projects in this area</p>
+<div class="project-list">
+{% for project in ordered %}
+<article class="project-card{% if project.ongoing == 0 %} past{% endif %}" id="{{ project.key }}">
+<div class="project-side">
+{% if project.ongoing == 1 %}<span class="status-pill">Active</span>{% else %}<span class="status-pill done">Completed</span>{% endif %}
+<span class="project-period">{{ project.period }}</span>
+</div>
+<div class="project-main">
+<span class="work-kicker">{{ project.kicker }}</span>
+<h3>{{ project.title }}</h3>
+<dl class="project-facts">
+<dt>Funder</dt><dd>{{ project.funder }}</dd>
+<dt>Lead</dt><dd>{{ project.lead }}</dd>
+{% if project.members %}<dt>Team</dt><dd>{{ project.members }}</dd>{% endif %}
+</dl>
+{% if project.summary %}<div class="project-summary">{{ project.summary | markdownify }}</div>{% endif %}
+</div>
+</article>
+{% endfor %}
+</div>
+{% endif %}
+{% assign theme_query = "@*[tag=" | append: theme.key | append: "]*" %}
+{% capture papers %}{% bibliography --query {{ theme_query }} %}{% endcapture %}
+{% if papers contains "<li>" %}<a class="pub-btn" data-toggle="collapse" href="#{{ theme.key }}-papers" role="button" aria-expanded="false" aria-controls="{{ theme.key }}-papers">Selected papers<span class="sr-only"> on {{ theme.title | downcase }}</span></a>
+<div class="collapse" id="{{ theme.key }}-papers">
+<div class="publications">{{ papers }}</div>
+</div>{% endif %}
+</section>
+{% endfor %}
+
+<section class="org-section" aria-labelledby="funders">
+<h2 id="funders">Funders and contracting partners</h2>
+<p class="section-intro">Our work is supported by grants and contracts from federal and state agencies and the University of Oregon, and carried out with schools and community organizations.</p>
+{% include org-list.html %}
+</section>
