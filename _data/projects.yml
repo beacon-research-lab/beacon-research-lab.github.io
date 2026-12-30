@@ -1,14 +1,22 @@
+# Shown on the Research page under the focus area named in theme.
+# key: short name for the project's link (/research/#key)
+# theme: a key from _data/research_themes.yml
 # ongoing: 1 for current projects, 0 for past ones
+# summary: one or two sentences. Leave it empty to hide it.
 - title: "CAMS-4Teens in School Based Health Centers"
+  key: cams-4teens
+  theme: suicide-prevention
   period: "2026-2029"
   kicker: "NIMH · R01"
   funder: "National Institute of Mental Health (NIMH), Grant 1R01MH144638-01"
   lead: "Sunny Bai and Mark Hammond (PIs)"
   members:
   ongoing: 1
-  summary: "[One- or two-sentence summary of the project.]"
+  summary: # TODO: one or two sentences about the project
 
 - title: "Linking Organization and Workforce Capacity in Oregon Schools to Youth Suicide Outcomes"
+  key: workforce-capacity
+  theme: suicide-prevention
   period: "2025-2027"
   kicker: "ACCESS Center pilot"
   funder: "ACCESS Center pilot project, Prevention Science Institute, University of Oregon"
@@ -18,24 +26,31 @@
   summary: "Using existing Oregon state administrative and epidemiological data, this project first describes how ready schools' organizations and professionals are to deliver evidence-based suicide interventions, such as the number of trained professionals. It then tests whether that capacity is linked to lower rates of suicidal ideation and attempts, and of urgent and emergency care use, among Oregon 6th, 8th and 11th graders. ([Project page](https://psiaccesscenter.uoregon.edu/pilot-projects/))"
 
 - title: "Oregon Comprehensive Suicide Prevention"
+  key: comprehensive-suicide-prevention
+  theme: suicide-prevention
   period: "2022–2027"
   kicker: "CDC · Injury Center"
   funder: "Centers for Disease Control and Prevention, National Center for Injury Prevention and Control (Comprehensive Suicide Prevention, CDC-RFA-CE22-2204), Grant NU50CE002599"
   lead: "Implementation and evaluation partner"
   members:
   ongoing: 1
-  summary: "[One- or two-sentence summary of the lab's work on this award.]"
+  summary: # TODO: one or two sentences about the lab's work on this award
 
 - title: "Project AWARE (Advancing Wellness and Resiliency in Education)"
+  key: project-aware
+  theme: mental-health-systems
   period: "2022-2027"
   kicker: "SAMHSA · Project AWARE"
   funder: "Substance Abuse and Mental Health Services Administration (SAMHSA), Grant H79SM086285 (UO award 13607024)"
   lead: "Implementation and evaluation partner"
   members:
   ongoing: 1
-  summary: "[One- or two-sentence summary of the lab's work on this award.] [SAMHSA's Project AWARE](https://www.samhsa.gov/mental-health/children-and-families/school-health/project-aware) supports school-based youth mental health awareness and connection to services."
+  # TODO: add one or two sentences about the lab's work on this award
+  summary: "[SAMHSA's Project AWARE](https://www.samhsa.gov/mental-health/children-and-families/school-health/project-aware) supports school-based youth mental health awareness and connection to services."
 
 - title: "Belonging & Community Connection: A Continuum of Care for Rural Prevention and Wellness"
+  key: belonging-community-connection
+  theme: behavioral-health-promotion
   period: "2026–2028"
   kicker: "CMS · Rural Health Transformation"
   funder: "Catalyst Award, federal Rural Health Transformation Program (RHTP), funded by the Centers for Medicare & Medicaid Services and administered by the Oregon Health Authority"
@@ -46,6 +61,8 @@
 
 # Past Projects
 - title: "Rapid Engagement"
+  key: rapid-engagement
+  theme: mental-health-systems
   period: "2021–2024"
   kicker: "OHA"
   funder: "Oregon Health Authority"

@@ -2,6 +2,7 @@
 title: News
 layout: page
 permalink: /news/
+published: false # hidden from the site; see "Hidden pages" in README.md
 lead: "What's been happening in the lab."
 ---
 

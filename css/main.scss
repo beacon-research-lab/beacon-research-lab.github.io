@@ -104,7 +104,17 @@ a { text-underline-offset: 3px; }
 .theme-img { width: 260px; max-width: 40%; object-fit: cover; }
 @media (max-width: 767px) { .theme-card { flex-direction: column; } .theme-img { max-width: 100%; } }
 
-/* ---------- Projects: funders and contracting partners ---------- */
+/* ---------- Research: focus areas, projects, funders ---------- */
+.page-intro { font-size: 18px; line-height: 1.7; margin-top: 8px; }
+.jump-nav { margin: 24px 0 56px; }
+.jump-nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 0; padding: 0; }
+.jump-nav a { display: inline-block; padding: 6px 0; font-weight: 600; color: $ink; }
+.jump-nav a:hover { color: $plum; }
+.research-area { margin-bottom: 72px; }
+.research-area .area-projects { max-width: none; margin: 36px 0 0; padding-bottom: 12px; border-bottom: 1px solid $line; color: $muted; font-size: 15px; font-weight: 600; }
+.research-area .project-list { margin-bottom: 0; }
+.research-area, .project-card { scroll-margin-top: 24px; }
+
 .org-section { margin: 24px 0 56px; }
 .org-section h2 { scroll-margin-top: 24px; }
 .section-intro { color: $muted; max-width: 42em; margin-bottom: 8px; }
